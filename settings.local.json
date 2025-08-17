@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter analyze:*)",
+      "Bash(dart analyze:*)",
+      "Bash(grep:*)",
+      "Bash(flutter pub:*)",
+      "Bash(flutter test:*)",
+      "Bash(rm:*)",
+      "Bash(flutter run:*)",
+      "Bash(flutter:*)",
+      "Bash(r)",
+      "Bash(npm install)",
+      "Bash(npm run build:*)",
+      "Bash(npx:*)",
+      "Bash(node dist/tools/cli.js:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git remote add:*)"
+    ],
+    "deny": []
+  },
+  "enabledMcpjsonServers": [
+    "notion"
+  ]
+}
